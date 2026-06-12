@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Harness Auditor"
+  short_description: "双轴审计软件阶段与 Codex Harness 成熟度"
+  default_prompt: "Use $project-harness-auditor to audit the current repository across software development stage and Codex Harness maturity."
